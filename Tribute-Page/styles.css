@@ -1,0 +1,94 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    background-color: lightgray;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+#img-div{
+    margin: 30px auto;
+    max-width: 600px;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#image{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin:20px auto;
+    border-radius: 8px;
+}
+
+img-caption{
+    margin-top:10px;
+    font-style: italic;
+    color:#555;
+}
+
+#title{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+#tribute-info{
+    max-width: 700px;
+    margin:20px auto 30px auto;
+    text-align: left;
+    /* background-color: #dcb8e4; */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#tribute-info p{
+    margin-bottom: 15px;
+}
+
+audio, video{
+    margin-top:25px;
+    max-width: 100%;
+    border-radius: 10px;
+    outline:none;
+    display:block;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+audio{
+    background-color: indianred;
+}
+video{
+    background-color:bisque;
+}
+
+#tribute-link{
+    display: block;
+    
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 25px;
+    padding: 10px 20px;
+    text-align: center;
+    background-color: #2980be;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition:background-color 0.3s;
+}
+
+#tribute-link:hover{
+    background-color: #1c5980;
+}
